@@ -1,0 +1,302 @@
+.card img {
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .card {
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 5%;
+    }
+
+    .pagination {
+      justify-content: center;
+      
+      margin-top: 15px;
+    }
+
+    .page-item.active .page-link {
+      background-color: #002fff;
+      border-color: #002fff;
+    }
+
+    h2 {
+      font-weight: bold;
+      color: #001b8c;
+    }
+
+    #numbers,
+    #enquiry {
+      background-image: url('https://www.khatribandhuicecream.com/_next/image?url=%2Fbackground.png&w=1920&q=100');
+      object-fit: cover;
+      height: 450px;
+    }
+
+  
+
+    .contact-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .icon-box {
+      width: 45px;
+      height: 45px;
+      background: #001c80;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      margin-right: 12px;
+      font-size: 20px;
+    }
+
+    .contact-info {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .btn-custom {
+      background: #001c80;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 8px;
+    }
+
+    .btn-custom:hover {
+      background: #002db3;
+      color: #fff;
+    }
+
+    
+
+
+
+        body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .process-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .process-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 50px;
+      color: #0b2a6f;
+    }
+
+    .timeline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 45px;
+      left: 50px;
+      right: 50px;
+      border-top: 2px dashed #ccc;
+      z-index: 1;
+    }
+
+    .step {
+      position: relative;
+      text-align: center;
+      width: 30%;
+      z-index: 2;
+    }
+
+    .step .icon {
+      width: 80px;
+      height: 80px;
+      margin: auto;
+      border: 2px solid #eee;
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .step h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 15px 0 10px;
+    }
+
+    .step p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    
+    @media (max-width: 768px) {
+      .timeline {
+        flex-direction: column;
+      }
+
+      .timeline::before {
+        display: none;
+      }
+
+      .step {
+        width: 100%;
+        margin-bottom: 40px;
+      }
+    }
+
+
+   
+    #numbers {
+     background-image: url('https://www.khatribandhuicecream.com/_next/image?url=%2Fbackground.png&w=1920&q=100');
+      object-fit: cover;
+      padding: 50px 15px;
+    }
+
+   
+    #numbers h2 {
+      font-weight: 700;
+      color: #001b74; 
+      margin-bottom: 40px;
+    }
+
+   
+    #numbers h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #000;
+      margin-bottom: 10px;
+    }
+
+   
+    #numbers h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #001b74;
+    }
+
+  
+    #numbers p {
+      font-size: 0.95rem;
+      color: #444;
+      max-width: 250px;
+      margin: 0 auto;
+    }
+
+    
+    .number-box:hover {
+      transform: translateY(-5px);
+      transition: 0.3s ease-in-out;
+    }
+
+   
+
+      .card-container {
+    display: flex;
+   
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .card {
+   
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-decoration: none; 
+    color: inherit; 
+  }
+
+  .card-img-top {
+    
+    object-fit: cover;       
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+ 
+    
+   
+    body {
+      background-color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    .blog-title {
+      text-align: center;
+      font-weight: bold;
+      font-size: 2rem;
+      color: #1a237e;
+      margin: 40px 0 30px;
+    }
+
+    .blog-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .blog-card img {
+      height: 180px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .blog-card .card-body {
+      padding: 15px;
+    }
+
+    .blog-card h5 {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #1a237e;
+      margin-bottom: 8px;
+    }
+
+    .blog-date {
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 8px;
+    }
+
+    .blog-desc {
+      font-size: 0.9rem;
+      color: #555;
+    }
